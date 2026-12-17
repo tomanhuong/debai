@@ -151,6 +151,23 @@ p+p{margin-top:10px}
 .warn{margin-top:18px;background:var(--warm);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:12px 14px;font-size:15px}
 .warn a{color:var(--navy);font-weight:700}
 .ver{display:block;margin-top:14px;font-size:12px;color:var(--sub-dark)}
+.restore{background:var(--ok-bg);color:var(--ok-ink);border-radius:10px;padding:12px 14px;margin-bottom:12px;font-size:15px}
+.restore b{display:block;color:var(--navy)}
+.restore button{display:block;margin-top:8px;min-height:44px;background:none;border:0;padding:0;color:var(--navy);font:600 14px inherit;font-family:inherit;text-decoration:underline;cursor:pointer}
+h2.big{font-size:34px;line-height:1.15;margin-bottom:6px}
+h2.big::after{content:"";display:block;width:72px;height:6px;border-radius:3px;background:var(--gold);margin-top:12px}
+.big-sub{font-size:17px;margin-bottom:22px}
+.big-sub b{color:var(--navy)}
+.bens{display:grid;gap:12px}
+.ben{display:grid;grid-template-columns:44px 1fr;gap:12px;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.ben.cur{border:2px solid var(--gold)}
+.ben .n{width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--white);font-weight:800;display:grid;place-items:center}
+.ben.cur .n{background:var(--gold);color:var(--navy)}
+.ben-h{display:block;font-size:19px;line-height:1.3;color:var(--navy)}
+.ben .free{display:inline-block;margin-top:6px;font-size:12px;font-weight:800;color:var(--white);background:var(--teal-ink);border-radius:999px;padding:2px 10px}
+.ben p{margin-top:6px}
+.ben small{display:block;margin-top:6px;font-size:13px;color:var(--sub)}
+@media(min-width:860px){h2.big{font-size:48px}.bens{grid-template-columns:repeat(5,minmax(0,1fr))}.ben{grid-template-columns:1fr;align-content:start}}
 /* Commit */
 .commit li{list-style:none;padding:14px 0 14px 44px;position:relative;border-bottom:1px solid var(--line)}
 .commit li::before{content:"🛡";position:absolute;left:4px;top:12px;font-size:22px}
@@ -225,8 +242,14 @@ footer{background:var(--navy-2);color:var(--sub-dark);padding:40px 0 calc(90px +
   .three{grid-template-columns:repeat(3,1fr)}
   .six{grid-template-columns:repeat(3,1fr)}
   .six .grp{display:none}
-  .stats{grid-template-columns:repeat(4,1fr)}
-  .coach .wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+  .stats{grid-template-columns:1fr 1fr}
+  .coach-top{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:start}
+  .coach-top .coach-img{position:sticky;top:24px}
+  .proc{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+  .proc-row{grid-template-columns:1fr;gap:10px;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:18px;border-bottom:1px solid var(--line);align-content:start}
+  .proc-row.cur{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold) inset}
+  .tst{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .gal figure{flex-basis:calc((100% - 24px)/3)}
   .card{max-width:720px;margin:0 auto;padding:30px}
   .prog{margin:-30px -30px 20px;padding:14px 30px}
   .sticky-cta{display:none}
@@ -275,51 +298,24 @@ footer{background:var(--navy-2);color:var(--sub-dark);padding:40px 0 calc(90px +
   </div>
 </section>
 
-<!-- S3 Cách làm -->
-<section style="padding-top:0">
-  <div class="wrap">
-    <span class="label">Phương pháp 3D · tự nhiên nhưng có quy trình</span>
-    <h2>Đầu tư đúng chỗ, không thử sai thêm lần nữa</h2>
-    <div class="three">
-      <div class="on"><small>Bước 1 · Phiếu này</small><h3>Đúng bài toán</h3><p>Gọi đúng tên thói quen cần có và điều đang cản trở.</p></div>
-      <div><small>Bước 2</small><h3>Đúng hệ thống</h3><p>Con đường và đồng đội để thói quen diễn ra mỗi ngày.</p></div>
-      <div><small>Bước 3</small><h3>Đúng năng lượng</h3><p>Sức khỏe, yêu thương, trí tuệ để đi đường dài.</p></div>
-    </div>
-    <p class="base" style="color:var(--text);font-size:16px">Phiếu này là <b>bước Đúng bài toán</b>: bạn gọi tên <b>Mong muốn</b> (thói quen cần có) · <b>Thực tế</b> (đang làm gì thay vào đó) · <b>Rào cản</b> (điều gì cản trở). Nền tảng là <b>Action Learning</b> chuẩn WIAL.</p>
-    <div class="six-d"><h3 class="six-h">Rào cản được soi qua 6 khía cạnh</h3>
-    <div class="six">
-      <div class="grp">Bản thân người làm</div>
-      <div>Họ có <b>muốn</b> làm không?</div>
-      <div>Họ có <b>biết cách, làm được</b> không?</div>
-      <div class="grp">Sếp và đồng nghiệp</div>
-      <div>Xung quanh có <b>cổ vũ</b> không?</div>
-      <div>Có ai <b>chỉ dẫn, hỗ trợ</b> không?</div>
-      <div class="grp">Chính sách và môi trường</div>
-      <div>Thưởng, phạt, KPI có <b>khuyến khích</b> không?</div>
-      <div>Công cụ, thời gian có giúp làm <b>dễ</b> không?</div>
-    </div>
-    </div>
-  </div>
-</section>
-
-<!-- S4 Bạn nhận được gì · 5 bước -->
+<!-- S4 Bạn nhận được gì -->
 <section class="offer">
   <div class="wrap">
-    <span class="label">Bạn nhận được gì</span>
-    <h2>5 bước, 4 bước đầu hoàn toàn miễn phí</h2>
-    <div class="proc">
-      <div class="proc-row cur"><div class="n">1</div><div><b>Bạn điền phiếu và gửi</b><div class="t">Trong 24 giờ · khoảng 25 phút</div><p class="get">Nhận: bài toán rõ dần ngay khi điền</p></div></div>
-      <div class="proc-row"><div class="n">2</div><div><b>Mình đọc, hỏi lại nếu cần, hẹn lịch Zoom</b><div class="t">Trong 24 giờ sau khi nhận phiếu</div><p class="get">Nhận: câu hỏi làm rõ, lịch hẹn</p></div></div>
-      <div class="proc-row"><div class="n">3</div><div><b>Buổi Zoom chẩn đoán 60 phút</b><div class="t">Theo lịch hẹn</div><p class="get">Nhận: góc nhìn chuyên môn và giải pháp đề xuất riêng</p></div></div>
-      <div class="proc-row"><div class="n">4</div><div><b>Hai bên thống nhất phương án</b><div class="t">Sau buổi Zoom</div><p class="get">Nhận: phương án vừa với đội nhóm của bạn</p></div></div>
-      <div class="proc-row"><div class="n">5</div><div><b>Bạn quyết định hợp tác</b><div class="t">Bạn chủ động</div><p class="get">Chỉ hợp tác khi thấy thật sự phù hợp</p></div></div>
+    <h2 class="big">Bạn nhận được gì?</h2>
+    <p class="big-sub">5 điều, trong đó <b>4 điều đầu hoàn toàn miễn phí</b></p>
+    <div class="bens">
+      <div class="ben cur"><div class="n">1</div><div><b class="ben-h">Bài toán của bạn có tên rõ ràng</b><span class="free">MIỄN PHÍ</span><p>Ngay khi điền phiếu, không phải chờ ai</p><small>Bạn điền phiếu · khoảng 25 phút</small></div></div>
+      <div class="ben"><div class="n">2</div><div><b class="ben-h">Phản hồi riêng trong 24 giờ</b><span class="free">MIỄN PHÍ</span><p>Câu hỏi làm rõ và lịch hẹn Zoom</p><small>Mình đọc phiếu của bạn</small></div></div>
+      <div class="ben"><div class="n">3</div><div><b class="ben-h">60 phút chẩn đoán 1–1 qua Zoom</b><span class="free">MIỄN PHÍ</span><p>Góc nhìn chuyên môn và giải pháp đề xuất riêng cho đội nhóm bạn</p><small>Theo lịch bạn chọn</small></div></div>
+      <div class="ben"><div class="n">4</div><div><b class="ben-h">Phương án vừa với đội nhóm của bạn</b><span class="free">MIỄN PHÍ</span><p>Hai bên cùng điều chỉnh đến khi thấy trúng</p><small>Sau buổi Zoom</small></div></div>
+      <div class="ben"><div class="n">5</div><div><b class="ben-h">Bạn toàn quyền quyết định</b><p>Chỉ hợp tác khi thấy thật sự phù hợp</p><small>Bạn chủ động</small></div></div>
     </div>
   </div>
 </section>
 
 <!-- S6 Người đồng hành -->
 <section class="coach">
-  <div class="wrap">
+  <div class="wrap coach-top">
     <div>
       <div class="coach-img"><img src="anh-ao-thun.jpg" alt="Coach Toma Nhưỡng"></div>
     </div>
@@ -366,7 +362,6 @@ footer{background:var(--navy-2);color:var(--sub-dark);padding:40px 0 calc(90px +
 <!-- S7 Cam kết -->
 <section>
   <div class="wrap">
-    <span class="label">Cam kết</span>
     <h2>Mình nhận phần rủi ro, bạn chỉ cần chia sẻ thật</h2>
     <ul class="commit">
       <li><b>Miễn phí từ bước 1 đến bước 4,</b> không ràng buộc.</li>
@@ -388,7 +383,6 @@ footer{background:var(--navy-2);color:var(--sub-dark);padding:40px 0 calc(90px +
 <!-- S11 Hỏi đáp -->
 <section>
   <div class="wrap">
-    <span class="label">Hỏi đáp</span>
     <h2>Bạn có thể đang thắc mắc</h2>
     <div class="faq"><h3>Mất bao lâu?</h3><p>Khoảng 25 phút. Điền dở thì trang tự lưu trên máy, bạn quay lại điền tiếp.</p></div>
     <div class="faq"><h3>Có câu không trả lời được thì sao?</h3><p>Cứ bỏ qua. Mình sẽ cùng bạn làm rõ ở buổi Zoom.</p></div>
@@ -494,11 +488,11 @@ ALLQ.push('K7_1','K7_2');
 const PHIEN='1.0.0';
 const API_URL='https://script.google.com/macros/s/AKfycbwkqRR0e4mzUoUEmgi-EJ0BOJgtcUMQZXKEKPi6738NY738eRQPtD7s0CuuzZEgbBJ9/exec';   // ví dụ: https://script.google.com/macros/s/xxxx/exec
 const KEY='goi-ten-bai-toan-nhap';
-let data={}, step=0, sent=false, phieuId='', warned=false;
+let data={}, step=0, sent=false, phieuId='', warned=false, savedAt=0, restored=0;
 function taoId(){ try{ return crypto.randomUUID().replace(/-/g,''); }catch(e){ return Date.now().toString(36)+Math.random().toString(36).slice(2,12); } }
-try{ const s=JSON.parse(localStorage.getItem(KEY)||'{}'); data=s.data||{}; step=s.step||0; phieuId=s.phieuId||''; }catch(e){}
+try{ const s=JSON.parse(localStorage.getItem(KEY)||'{}'); data=s.data||{}; step=s.step||0; phieuId=s.phieuId||''; savedAt=s.savedAt||0; }catch(e){}
 if(!phieuId) phieuId=taoId();
-function save(){ try{ localStorage.setItem(KEY,JSON.stringify({data,step,phieuId})); setSaved('Đã lưu nháp trên máy này'); }catch(e){ setSaved(''); } }
+function save(){ try{ savedAt=Date.now(); localStorage.setItem(KEY,JSON.stringify({data,step,phieuId,savedAt})); setSaved('Đã lưu nháp trên máy này'); }catch(e){ setSaved(''); } }
 function setSaved(t){ const el=document.getElementById('saved'); if(el) el.textContent=t; }
 const esc = s => String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function answered(){ return ALLQ.filter(k=>(data[k]||'').toString().trim()).length; }
@@ -524,6 +518,7 @@ function render(){
   const card=document.getElementById('card');
   if(sent){ return renderThanks(); }
   let h='<div class="prog"><div class="prog-top"><span>Phiếu Gọi tên bài toán</span><span id="cnt">Đã trả lời '+answered()+'/'+ALLQ.length+'</span></div><div class="bar"><i id="barfill" style="width:'+pct()+'%"></i></div></div>';
+  if(restored) h+='<div class="restore" id="restore"><b>Chào mừng bạn quay lại!</b> Mình đã giữ nguyên '+restored+' câu bạn điền lần trước'+(savedAt?' (lưu lúc '+new Date(savedAt).toLocaleString('vi-VN',{hour:'2-digit',minute:'2-digit',day:'2-digit',month:'2-digit'})+')':'')+'. Bạn điền tiếp từ chỗ còn trống nhé.<button type="button" id="reset">Xoá hết, điền lại từ đầu</button></div>';
   h+='<div class="skip-note">Trả lời lần lượt, bài toán sẽ rõ dần ngay trong lúc điền. Câu nào chưa trả lời được thì cứ bỏ qua; điền dở, trang tự lưu trên máy.</div>';
   let lastPart='';
   STEPS.forEach(s=>{
@@ -576,6 +571,9 @@ function bind(){
     box.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.v===data[k])); save(); updCount();
   }));
   document.getElementById('send').onclick=submit;
+  const rs=document.getElementById('reset');
+  if(rs) rs.onclick=()=>{ if(rs.dataset.ok!=='1'){ rs.dataset.ok='1'; rs.textContent='Bấm lần nữa để xoá hết'; return; }
+    data={}; phieuId=taoId(); restored=0; try{ localStorage.removeItem(KEY); }catch(e){} render(); };
 }
 function updCount(){ const t=document.getElementById('cnt'); if(t) t.textContent='Đã trả lời '+answered()+'/'+ALLQ.length; const f=document.getElementById('barfill'); if(f) f.style.width=pct()+'%'; }
 function scrollCard(){ document.getElementById('phieu').scrollIntoView({behavior:'smooth'}); }
@@ -660,6 +658,9 @@ document.getElementById('tst').addEventListener('click',e=>{const b=e.target.clo
   g.tabIndex=0; g.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1);});
 }
 
+/* Khách quay lại: khôi phục câu đã điền, đổi chữ nút ở đầu trang */
+restored=answered()+Object.keys(data).filter(k=>/_vd$/.test(k)&&String(data[k]).trim()).length;
+if(restored){ document.querySelectorAll('[data-go]').forEach(a=>a.textContent='Tiếp tục điền phiếu →'); }
 render();
 </script>
 </body>
