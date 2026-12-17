@@ -362,6 +362,23 @@ footer{background:var(--navy-2);color:var(--sub-dark);padding:40px 0 calc(90px +
   .usp-lead{font-size:19px}
   .usp-proof img{transform:rotate(1.5deg)}
 }
+
+/* Hồ sơ: phân loại bằng màu */
+.creds li{padding:14px 0}
+.creds li::before{display:none}
+.cr-tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 10px;margin-bottom:6px}
+.cr-cert .cr-tag{background:var(--gold);color:var(--navy)}
+.cr-exp .cr-tag{background:var(--teal-ink);color:var(--white)}
+.cr-book .cr-tag{border:1px solid var(--lemon);color:var(--lemon)}
+.cr-exp::before{background:var(--teal)!important}
+.cr-book::before{background:var(--lemon)!important}
+.cr-role{display:block;color:var(--white);font-size:18px;line-height:1.35}
+.cr-book .cr-role{font-style:italic}
+.cr-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:4px}
+.cr-org{color:var(--lemon);font-weight:700;font-size:15px}
+.cr-time{font-size:12px;font-weight:700;color:var(--white);background:rgba(255,255,255,.12);border-radius:6px;padding:2px 8px}
+.creds li small{margin-top:6px}
+.creds li small em{font-style:normal;color:var(--white);font-weight:700}
 </style>
 </head>
 <body>
@@ -460,12 +477,12 @@ footer{background:var(--navy-2);color:var(--sub-dark);padding:40px 0 calc(90px +
     <div>
       <h2>Coach Toma Nhưỡng</h2>
       <ul class="creds">
-        <li><b>Team Psychological Safety Certified Practitioner</b> · TEAM.AS.ONE · 05/12/2026<small>Chuyên gia thực hành được chứng nhận quốc tế về an toàn tâm lý đội nhóm · 28 giờ đào tạo được ICF công nhận</small></li>
-        <li><b>Certified Action Learning Coach</b> · WIAL · 31/12/2025 – 31/12/2027<small>Huấn luyện viên Action Learning được chứng nhận quốc tế (CALC) tại Hà Nội · WIAL Việt Nam</small></li>
-        <li><b>Đồng sáng lập</b> · Công ty CP Tập đoàn TingTong (2020 – nay)<small>Đơn vị quản lý vận hành trên 2.000 căn hộ chung cư</small></li>
-        <li><b>Huấn luyện viên</b> · X3 Năng Suất (2022 – 2026)<small>Cộng đồng huấn luyện năng suất với hơn 40.000 học viên</small></li>
-        <li><b>Senior Trainer</b> · OPPO Việt Nam (2015 – 2020)<small>Hãng điện thoại top đầu tại Việt Nam</small></li>
-        <li><b>Tác giả sách</b> · <i>Công thức cài đặt Thói Quen cho đội nhóm trong 90 ngày để chinh phục mọi mục tiêu</i><small>Nhà xuất bản Văn Học, 2025</small></li>
+        <li class="cr-cert"><span class="cr-tag">Chứng nhận quốc tế</span><b class="cr-role">Team Psychological Safety Certified Practitioner</b><span class="cr-meta"><span class="cr-org">TEAM.AS.ONE</span><span class="cr-time">05/12/2026</span></span><small>Chuyên gia thực hành được chứng nhận quốc tế về an toàn tâm lý đội nhóm · <em>28 giờ đào tạo</em> được ICF công nhận</small></li>
+        <li class="cr-cert"><span class="cr-tag">Chứng nhận quốc tế</span><b class="cr-role">Certified Action Learning Coach</b><span class="cr-meta"><span class="cr-org">WIAL</span><span class="cr-time">31/12/2025 – 31/12/2027</span></span><small>Huấn luyện viên Action Learning được chứng nhận quốc tế (CALC) tại Hà Nội · WIAL Việt Nam</small></li>
+        <li class="cr-exp"><span class="cr-tag">Kinh nghiệm</span><b class="cr-role">Đồng sáng lập</b><span class="cr-meta"><span class="cr-org">Công ty CP Tập đoàn TingTong</span><span class="cr-time">2020 – nay</span></span><small>Đơn vị quản lý vận hành <em>trên 2.000 căn hộ</em> chung cư</small></li>
+        <li class="cr-exp"><span class="cr-tag">Kinh nghiệm</span><b class="cr-role">Huấn luyện viên</b><span class="cr-meta"><span class="cr-org">X3 Năng Suất</span><span class="cr-time">2022 – 2026</span></span><small>Cộng đồng huấn luyện năng suất với <em>hơn 40.000 học viên</em></small></li>
+        <li class="cr-exp"><span class="cr-tag">Kinh nghiệm</span><b class="cr-role">Senior Trainer</b><span class="cr-meta"><span class="cr-org">OPPO Việt Nam</span><span class="cr-time">2015 – 2020</span></span><small>Hãng điện thoại top đầu tại Việt Nam</small></li>
+        <li class="cr-book"><span class="cr-tag">Tác giả</span><b class="cr-role">Công thức cài đặt Thói Quen cho đội nhóm trong 90 ngày để chinh phục mọi mục tiêu</b><span class="cr-meta"><span class="cr-org">Nhà xuất bản Văn Học</span><span class="cr-time">2025</span></span><small>Sách của Coach Toma Nhưỡng</small></li>
       </ul>
       <div class="stats">
         <div class="stat"><b>≤ 1 giờ</b><span>mỗi cuộc họp của ZEN-I sau 4 tháng Action Learning</span></div>
