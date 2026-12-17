@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gọi tên bài toán · Coach Toma Nhưỡng</title>
+<meta name="claude:search" content="Trang giới thiệu và phiếu đăng ký miễn phí của một coach doanh nghiệp. Người đọc xem cách làm, quy trình 5 bước rồi điền phiếu nhiều bước để gọi tên bài toán đội nhóm. Nền xanh tím than, điểm nhấn vàng, dạng landing page kèm biểu mẫu.">
+<meta name="description" content="Hiệu suất đội nhóm chưa đạt kỳ vọng? 25 phút trả lời phiếu, 24 giờ có phản hồi. Miễn phí.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#2B296D; --navy-2:#1E1C52; --gold:#FDB913; --lemon:#FFD400; --teal:#00A79D;
+  --teal-ink:#00756E; --gray:#F4F4F6; --sub-dark:var(--sub-dark); --sub-dark2:var(--sub-dark2); --ok-bg:var(--ok-bg); --ok-ink:var(--ok-ink); --ph:#707085; --warm:var(--warm); --line:#E4E4EA; --text:#333333; --sub:#6B6B80; --white:#fff; --sub-light:#E6E6F2;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+html{scroll-behavior:smooth}
+body{font-family:'Be Vietnam Pro',Arial,sans-serif;color:var(--text);background:var(--white);line-height:1.55;font-size:16px}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.label{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-ink);margin-bottom:10px}
+h1{font-size:30px;line-height:1.25;font-weight:800}
+h2{font-size:24px;line-height:1.3;font-weight:800;color:var(--navy);margin-bottom:18px}
+h3{font-size:17px;font-weight:700;color:var(--navy)}
+p+p{margin-top:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--gold);color:var(--navy);font-weight:800;font-size:17px;padding:16px 24px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;min-height:52px;box-shadow:0 6px 18px rgba(253,185,19,.35);width:100%;max-width:420px;font-family:inherit}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--navy);box-shadow:none;border:2px solid var(--line);font-weight:700}
+.note{font-size:13px;color:var(--sub);margin-top:10px}
+
+/* Hero */
+.hero{background:linear-gradient(160deg,var(--navy-2),var(--navy));color:var(--white);padding:0 0 40px;overflow:hidden}
+.hero .wrap{display:grid;gap:8px}
+.hero-img{margin:0 -20px;height:300px;overflow:hidden;position:relative}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,28,82,0) 55%,var(--navy-2) 100%)}
+.hero .label{color:var(--lemon)}
+.hero h1 em{font-style:normal;color:var(--lemon)}
+.hero p.lead{font-size:17px;color:var(--sub-light);margin:14px 0 22px}
+.hero .note{color:var(--sub-dark)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{font-size:13px;font-weight:600;background:rgba(255,255,255,.1);color:var(--white);padding:6px 12px;border-radius:999px}
+
+/* Pain */
+.pain-sub{color:var(--sub);margin:-8px 0 16px}
+.pgrid{display:grid;gap:12px}
+.pg{background:var(--gray);border-radius:var(--r);padding:16px}
+.pg h3{margin-bottom:6px}
+.pg li{list-style:none;position:relative;padding:7px 0 7px 30px;font-style:italic;border-top:1px solid var(--line)}
+.pg li:first-child{border-top:0}
+.pg li::before{content:"✕";font-style:normal;position:absolute;left:0;top:9px;width:20px;height:20px;border-radius:50%;background:var(--navy);color:var(--white);font-size:11px;font-weight:800;display:grid;place-items:center}
+@media(min-width:860px){.pgrid{grid-template-columns:1fr 1fr}}
+.truth{margin-top:18px;border-left:5px solid var(--gold);background:var(--warm);padding:16px 18px;border-radius:0 var(--r) var(--r) 0}
+.truth b{color:var(--navy)}
+
+/* 3D */
+.three{display:grid;gap:10px;margin-bottom:22px}
+.three div{border-radius:var(--r);padding:16px;background:var(--gray)}
+.three div.on{background:var(--navy);color:var(--white)}
+.three div.on h3{color:var(--lemon)}
+.three small{display:block;font-size:12px;font-weight:700;color:var(--teal-ink);margin-bottom:4px}
+.three div.on small{color:var(--sub-dark)}
+.steps3 li{list-style:none;padding:10px 0 10px 40px;position:relative;border-bottom:1px solid var(--line)}
+.steps3 li span{position:absolute;left:0;top:10px;width:28px;height:28px;border-radius:50%;background:var(--teal);color:var(--white);font-weight:800;display:grid;place-items:center;font-size:14px}
+.six{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.six div{border:1px solid var(--line);border-radius:12px;padding:12px;font-size:14px}
+.six div b{color:var(--navy)}
+.six .grp{grid-column:1/-1;font-size:12px;font-weight:700;color:var(--teal-ink);border:0;padding:6px 0 0;text-transform:uppercase;letter-spacing:.06em}
+.base{margin-top:16px;font-size:14px;color:var(--sub)}
+
+/* Offer */
+.offer{background:var(--gray)}
+.offer-list{display:grid;gap:12px}
+.offer-item{background:var(--white);border-radius:var(--r);padding:16px 16px 16px 58px;position:relative;border:1px solid var(--line)}
+.offer-item::before{content:"✓";position:absolute;left:16px;top:16px;width:28px;height:28px;border-radius:8px;background:var(--gold);color:var(--navy);font-weight:800;display:grid;place-items:center}
+.offer-item .free{display:inline-block;margin-left:6px;font-size:12px;font-weight:800;color:var(--teal-ink);border:1px solid var(--teal-ink);border-radius:999px;padding:1px 8px;vertical-align:2px}
+
+/* Process */
+.proc{display:grid;gap:0}
+.proc-row{display:grid;grid-template-columns:40px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.proc-row .n{width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--white);font-weight:800;display:grid;place-items:center}
+.proc-row.cur .n{background:var(--gold);color:var(--navy)}
+.proc-row .t{font-size:13px;font-weight:700;color:var(--teal-ink)}
+.get{font-size:14px;color:var(--text);margin-top:2px}
+.six-d{border:0;padding:6px 0 0}
+.banner{margin-top:18px;background:var(--gold);color:var(--navy);font-weight:800;text-align:center;padding:14px;border-radius:var(--r)}
+
+/* Coach */
+.coach{background:var(--navy);color:var(--white)}
+.coach h2{color:var(--white)}
+.coach .label{color:var(--lemon)}
+.coach-img{border-radius:var(--r);overflow:hidden;margin-bottom:20px}
+.creds li{list-style:none;padding:9px 0 9px 22px;border-bottom:1px solid rgba(255,255,255,.12);position:relative;color:var(--sub-light)}
+.creds li::before{content:"";position:absolute;left:0;top:17px;width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.creds li b{color:var(--white)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}
+.stat{background:rgba(255,255,255,.07);border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:12px}
+.stat b{display:block;font-size:24px;color:var(--lemon);line-height:1.2}
+.stat span{font-size:13px;color:var(--sub-dark2)}
+.clients{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.clients span{background:var(--white);color:var(--navy);font-weight:700;font-size:13px;padding:7px 12px;border-radius:8px}
+.quote-old{margin-top:22px;background:rgba(255,255,255,.07);border-radius:var(--r);padding:18px;font-style:italic;color:var(--white)}
+.quote small{display:block;font-style:normal;color:var(--sub-dark);margin-top:8px;font-size:13px}
+
+.belief{margin-top:14px;font-size:18px;font-weight:700;color:var(--lemon);font-style:italic}
+.sub-h{color:var(--white);font-size:19px;margin:34px 0 12px}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 86%;scroll-snap-align:start;background:rgba(255,255,255,.06);border-radius:var(--r);overflow:hidden;min-width:0}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--white)}
+.gal figcaption{font-size:13px;color:var(--sub-dark2);padding:10px 12px}
+.gal-nav{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+.gal-nav button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:var(--white);font-size:18px;cursor:pointer}
+.logos{background:var(--white);border-radius:var(--r);padding:10px}
+.tst{display:grid;gap:12px}
+.t{background:rgba(255,255,255,.07);border-radius:var(--r);padding:18px}
+.t q{display:block;font-size:17px;font-weight:700;color:var(--lemon);quotes:"“" "”"}
+.t p{color:var(--sub-light);margin-top:8px;font-size:15px}
+.t details{border:0;padding:0;margin-top:6px}
+.t summary{color:var(--lemon);font-size:14px;font-weight:600}
+.t summary::after{color:var(--lemon);font-size:18px}
+.t details p{margin-top:6px}
+.t .who{margin-top:10px;font-size:13px;color:var(--sub-dark)}
+.t .who b{color:var(--white)}
+@media(min-width:860px){.gal figure{flex-basis:32%}.tst{grid-template-columns:1fr 1fr}}
+.coach-img img{aspect-ratio:4/5;object-fit:cover;object-position:center top;width:100%}
+.part-band{display:flex;align-items:center;gap:12px;background:var(--navy);color:var(--white);border-radius:12px;padding:12px 14px;margin:30px 0 6px}
+.part-band:first-of-type{margin-top:6px}
+.part-band .pl{flex:none;width:38px;height:38px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:800;font-size:18px;display:grid;place-items:center}
+.part-band b{display:block;font-size:18px}
+.part-band small{display:block;font-size:13px;color:var(--sub-dark)}
+.step-head{margin-top:24px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+.kcode{display:inline-block;font-size:12px;font-weight:800;background:var(--navy);color:var(--white);border-radius:6px;padding:1px 6px;margin-right:6px}
+.kta{margin-top:10px;width:100%;font-family:inherit;font-size:16px;border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;min-height:64px}
+.kta:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(0,167,157,.15)}
+.coach-sub{color:var(--lemon);font-weight:700;font-size:17px;margin:-8px 0 14px}
+.mission{background:rgba(255,255,255,.07);border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:12px 14px;color:var(--sub-light);font-size:15px;margin-bottom:10px}
+.mission b{color:var(--white)}
+.creds li small{display:block;font-size:14px;color:var(--sub-dark);margin-top:2px}
+.six-h{margin:18px 0 2px}
+.faq{padding:14px 0;border-bottom:1px solid var(--line)}
+.faq h3{font-size:17px}
+.faq p{margin-top:4px}
+.more{margin-top:10px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--lemon);background:transparent;color:var(--lemon);font:700 15px inherit;font-family:inherit;cursor:pointer}
+.t-full p{color:var(--sub-light);margin-top:10px;font-size:15px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.warn{margin-top:18px;background:var(--warm);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:12px 14px;font-size:15px}
+.warn a{color:var(--navy);font-weight:700}
+.ver{display:block;margin-top:14px;font-size:12px;color:var(--sub-dark)}
+/* Commit */
+.commit li{list-style:none;padding:14px 0 14px 44px;position:relative;border-bottom:1px solid var(--line)}
+.commit li::before{content:"🛡";position:absolute;left:4px;top:12px;font-size:22px}
+.commit li b{color:var(--navy)}
+
+/* Form */
+.form-sec{background:var(--gray)}
+.card{background:var(--white);border-radius:18px;padding:22px 18px;box-shadow:0 4px 24px rgba(43,41,109,.08)}
+.prog{position:sticky;top:0;z-index:5;background:var(--white);padding:12px 0 10px;margin:-22px -18px 18px;padding-left:18px;padding-right:18px;border-radius:18px 18px 0 0;border-bottom:1px solid var(--line)}
+.prog-top{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:var(--navy)}
+.prog-top span:last-child{color:var(--sub);font-weight:600}
+.bar{height:8px;background:var(--gray);border-radius:999px;margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--teal);width:0;transition:width .3s}
+.skip-note{background:var(--ok-bg);color:var(--ok-ink);font-size:14px;padding:10px 12px;border-radius:10px;margin-bottom:16px}
+.step-title{font-size:20px;font-weight:800;color:var(--navy)}
+.step-sub{font-size:14px;color:var(--sub);margin:4px 0 16px}
+.grp-title{font-size:12px;font-weight:800;color:var(--teal-ink);text-transform:uppercase;letter-spacing:.06em;margin:20px 0 4px}
+.q{padding:14px 0;border-bottom:1px solid var(--line)}
+.q:last-child{border-bottom:0}
+.q label{display:block;font-weight:700;color:var(--navy);font-size:16px}
+.q .code{display:inline-block;font-size:12px;font-weight:800;background:var(--navy);color:var(--white);border-radius:6px;padding:1px 6px;margin-right:6px;vertical-align:2px}
+.q.star .code{background:var(--gold);color:var(--navy)}
+.q .why{font-size:13px;color:var(--sub);margin:3px 0 8px}
+.q textarea,.q input,.q select{width:100%;font-family:inherit;font-size:16px;border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;color:var(--text);background:var(--white);min-height:44px}
+.q textarea{min-height:76px;resize:vertical}
+.q textarea:focus,.q input:focus,.q select:focus{outline:none;border-color:var(--teal-ink);box-shadow:0 0 0 3px rgba(0,167,157,.15)}
+.q textarea::placeholder,.q input::placeholder{color:var(--ph)}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{font-family:inherit;font-size:14px;border:1.5px solid var(--line);background:var(--white);border-radius:999px;padding:9px 14px;color:var(--text);cursor:pointer;min-height:44px}
+.opts button.on{background:var(--navy);border-color:var(--navy);color:var(--white);font-weight:600}
+.habit{background:var(--lemon);color:var(--navy);font-weight:700;padding:12px 14px;border-radius:10px;margin-bottom:12px}
+.kc{border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:12px}
+.kc .k-h{font-weight:800;color:var(--navy)}
+.kc .k-d{font-size:13px;color:var(--sub);margin:4px 0 10px}
+.nav{display:flex;gap:10px;margin-top:22px}
+.nav .btn{flex:1}
+.save-state{font-size:12px;color:var(--sub);text-align:center;margin-top:10px}
+.thanks{text-align:center}
+.thanks .ok{width:64px;height:64px;border-radius:50%;background:var(--teal-ink);color:var(--white);font-size:32px;display:grid;place-items:center;margin:0 auto 14px}
+.wait{background:var(--warm);border-left:5px solid var(--gold);padding:14px;border-radius:0 12px 12px 0;text-align:left;margin-top:16px}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{font-weight:700;color:var(--navy);cursor:pointer;list-style:none;position:relative;padding-right:28px;min-height:44px;display:flex;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:8px;font-size:22px;color:var(--teal-ink)}
+details[open] summary::after{content:"–"}
+details p{margin-top:8px;color:var(--text)}
+
+footer{background:var(--navy-2);color:var(--sub-dark);padding:40px 0 calc(90px + env(safe-area-inset-bottom))}
+.ft{display:grid;gap:22px;justify-items:center;text-align:center}
+.ft-img{width:168px;height:168px;border-radius:50%;object-fit:cover;border:4px solid var(--gold)}
+.ft-body{display:grid;justify-items:center;gap:4px;width:100%}
+.ft-name{color:var(--white);font-size:22px;font-weight:800}
+.ft-tag{color:var(--lemon);font-weight:600}
+.tri{width:280px;margin:14px 0 10px;font-family:"Be Vietnam Pro",Arial,sans-serif}
+.ft-fb{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:rgba(255,255,255,.08);color:var(--white);font-weight:700;text-decoration:none}
+.ft-contact{display:grid;gap:8px;width:100%;max-width:420px}
+.ft-contact a{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:56px;padding:8px 16px;border-radius:12px;background:rgba(255,255,255,.08);color:var(--white);text-decoration:none;font-weight:700;text-align:left;overflow-wrap:anywhere}
+.ft-contact a span{font-size:12px;font-weight:600;color:var(--sub-dark)}
+@media(min-width:860px){.ft{grid-template-columns:auto 1fr;text-align:left;justify-items:start;align-items:center;gap:40px}.ft-img{width:220px;height:220px}.ft-body{justify-items:start}.ft-contact{grid-template-columns:repeat(3,1fr);max-width:none}footer{padding-bottom:40px}}
+
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:20;transform:translateY(110%);transition:transform .25s}
+.sticky-cta.show{transform:none}
+
+@media(min-width:860px){
+  h1{font-size:44px} h2{font-size:30px}
+  .hero{padding:56px 0}
+  .hero .wrap{grid-template-columns:1.2fr .8fr;align-items:center;gap:40px}
+  .hero-img{order:2;margin:0;height:520px;border-radius:24px}
+  .hero-img::after{display:none}
+  .three{grid-template-columns:repeat(3,1fr)}
+  .six{grid-template-columns:repeat(3,1fr)}
+  .six .grp{display:none}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .coach .wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+  .card{max-width:720px;margin:0 auto;padding:30px}
+  .prog{margin:-30px -30px 20px;padding:14px 30px}
+  .sticky-cta{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- S1 Đầu trang -->
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-img"><img src="anh-ao-thun.jpg" alt="Coach Toma Nhưỡng"></div>
+    <div>
+      <h1>Sếp ôm hết việc, <em>mà hiệu suất đội nhóm vẫn chưa đạt kỳ vọng?</em></h1>
+      <p class="lead">25 phút gọi tên bài toán. 24 giờ có phản hồi. <b>Miễn phí.</b></p>
+      <a class="btn" href="#phieu" data-go>Bắt đầu gọi tên bài toán →</a>
+    </div>
+  </div>
+</header>
+
+<!-- S2 Nỗi đau -->
+<section class="pain">
+  <div class="wrap">
+        <h2>Có phải đội nhóm của bạn đang như thế này?</h2>
+    <p class="pain-sub">Những điều các Sếp kể với mình nhiều nhất:</p>
+    <div class="pgrid">
+      <div class="pg"><h3>Mục tiêu không về đích</h3><ul>
+        <li>"Sếp làm ô sin: ôm hết việc, nhân viên chờ nhắc mới làm."</li>
+        <li>"Giao việc xong không ai làm tới nơi tới chốn, thử một hai lần không được là bỏ."</li>
+        <li>"Cam kết làm được vài bữa rồi bỏ dở, có sự cố cũng chẳng ai báo."</li></ul></div>
+      <div class="pg"><h3>Vấn đề không được giải</h3><ul>
+        <li>"Gặp vấn đề thì im lặng tự mò, không hỏi, không báo."</li>
+        <li>"Ai cũng cái tôi cao, chưa nghe hết đã phản biện; phòng ban làm việc riêng rẽ."</li>
+        <li>"Lỗi sai cứ lặp lại, không ai nhận trách nhiệm."</li>
+        <li>"Họp nhiều, kết quả của buổi họp là lịch họp tiếp theo."</li></ul></div>
+      <div class="pg"><h3>Cách làm giỏi không nhân bản được</h3><ul>
+        <li>"Không có quy trình, mỗi người làm một kiểu, kết quả lúc lên lúc xuống."</li>
+        <li>"Tuyển người mới về không biết cách làm, sếp lại phải lao vào chữa cháy."</li>
+        <li>"Lúc nào cũng nơm nớp lo người giỏi nghỉ việc, mang đi hết chất xám của công ty."</li></ul></div>
+      <div class="pg"><h3>Đã đầu tư mà không đổi</h3><ul>
+        <li>"Cho đi học, về hào hứng được vài tuần, rồi mọi thứ trở lại như trước."</li>
+        <li>"Việc cần làm mỗi ngày ai cũng biết, nhưng không ai làm đều."</li>
+        <li>"Không biết nên đầu tư vào đào tạo, công cụ, chính sách hay con người."</li></ul></div>
+    </div>
+    <div class="truth"><b>Đội ngũ không thiếu kiến thức. Đội ngũ thiếu thói quen then chốt.</b><br>Đào tạo chỉ giải được khi họ <i>chưa biết cách</i>. Gọi đúng tên bài toán giúp bạn đầu tư đúng chỗ.</div>
+  </div>
+</section>
+
+<!-- S3 Cách làm -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <span class="label">Phương pháp 3D · tự nhiên nhưng có quy trình</span>
+    <h2>Đầu tư đúng chỗ, không thử sai thêm lần nữa</h2>
+    <div class="three">
+      <div class="on"><small>Bước 1 · Phiếu này</small><h3>Đúng bài toán</h3><p>Gọi đúng tên thói quen cần có và điều đang cản trở.</p></div>
+      <div><small>Bước 2</small><h3>Đúng hệ thống</h3><p>Con đường và đồng đội để thói quen diễn ra mỗi ngày.</p></div>
+      <div><small>Bước 3</small><h3>Đúng năng lượng</h3><p>Sức khỏe, yêu thương, trí tuệ để đi đường dài.</p></div>
+    </div>
+    <p class="base" style="color:var(--text);font-size:16px">Phiếu này là <b>bước Đúng bài toán</b>: bạn gọi tên <b>Mong muốn</b> (thói quen cần có) · <b>Thực tế</b> (đang làm gì thay vào đó) · <b>Rào cản</b> (điều gì cản trở). Nền tảng là <b>Action Learning</b> chuẩn WIAL.</p>
+    <div class="six-d"><h3 class="six-h">Rào cản được soi qua 6 khía cạnh</h3>
+    <div class="six">
+      <div class="grp">Bản thân người làm</div>
+      <div>Họ có <b>muốn</b> làm không?</div>
+      <div>Họ có <b>biết cách, làm được</b> không?</div>
+      <div class="grp">Sếp và đồng nghiệp</div>
+      <div>Xung quanh có <b>cổ vũ</b> không?</div>
+      <div>Có ai <b>chỉ dẫn, hỗ trợ</b> không?</div>
+      <div class="grp">Chính sách và môi trường</div>
+      <div>Thưởng, phạt, KPI có <b>khuyến khích</b> không?</div>
+      <div>Công cụ, thời gian có giúp làm <b>dễ</b> không?</div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- S4 Bạn nhận được gì · 5 bước -->
+<section class="offer">
+  <div class="wrap">
+    <span class="label">Bạn nhận được gì</span>
+    <h2>5 bước, 4 bước đầu hoàn toàn miễn phí</h2>
+    <div class="proc">
+      <div class="proc-row cur"><div class="n">1</div><div><b>Bạn điền phiếu và gửi</b><div class="t">Trong 24 giờ · khoảng 25 phút</div><p class="get">Nhận: bài toán rõ dần ngay khi điền</p></div></div>
+      <div class="proc-row"><div class="n">2</div><div><b>Mình đọc, hỏi lại nếu cần, hẹn lịch Zoom</b><div class="t">Trong 24 giờ sau khi nhận phiếu</div><p class="get">Nhận: câu hỏi làm rõ, lịch hẹn</p></div></div>
+      <div class="proc-row"><div class="n">3</div><div><b>Buổi Zoom chẩn đoán 60 phút</b><div class="t">Theo lịch hẹn</div><p class="get">Nhận: góc nhìn chuyên môn và giải pháp đề xuất riêng</p></div></div>
+      <div class="proc-row"><div class="n">4</div><div><b>Hai bên thống nhất phương án</b><div class="t">Sau buổi Zoom</div><p class="get">Nhận: phương án vừa với đội nhóm của bạn</p></div></div>
+      <div class="proc-row"><div class="n">5</div><div><b>Bạn quyết định hợp tác</b><div class="t">Bạn chủ động</div><p class="get">Chỉ hợp tác khi thấy thật sự phù hợp</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- S6 Người đồng hành -->
+<section class="coach">
+  <div class="wrap">
+    <div>
+      <div class="coach-img"><img src="anh-ao-thun.jpg" alt="Coach Toma Nhưỡng"></div>
+    </div>
+    <div>
+      <h2>Coach Toma Nhưỡng</h2>
+      <ul class="creds">
+        <li><b>Certified Action Learning Coach</b> · WIAL · 31/12/2025 – 31/12/2027<small>Huấn luyện viên Action Learning được chứng nhận quốc tế (CALC) tại Hà Nội · WIAL Việt Nam</small></li>
+        <li><b>Đồng sáng lập</b> · Công ty CP Tập đoàn TingTong (2020 – nay)<small>Đơn vị quản lý vận hành trên 2.000 căn hộ chung cư</small></li>
+        <li><b>Huấn luyện viên</b> · X3 Năng Suất (2022 – 2026)<small>Cộng đồng huấn luyện năng suất với hơn 40.000 học viên</small></li>
+        <li><b>Senior Trainer</b> · OPPO Việt Nam (2015 – 2020)<small>Hãng điện thoại top đầu tại Việt Nam</small></li>
+        <li><b>Tác giả sách</b> · <i>Công thức cài đặt Thói Quen cho đội nhóm trong 90 ngày để chinh phục mọi mục tiêu</i><small>Nhà xuất bản Văn Học, 2025</small></li>
+      </ul>
+      <div class="stats">
+        <div class="stat"><b>≤ 1 giờ</b><span>mỗi cuộc họp của ZEN-I sau 4 tháng Action Learning</span></div>
+        <div class="stat"><b>+30%</b><span>doanh thu X Holdings sau một dự án đột phá</span></div>
+        <div class="stat"><b>14 ngày</b><span>người mới làm đạt chuẩn, trước đây mất hơn 60 ngày (2 vị trí tại TingTong, 2025)</span></div>
+        <div class="stat"><b>9,5/10</b><span>đội Zen chấm sau 7 buổi huấn luyện (109 phiếu, 2026)</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <h3 class="sub-h">Hình ảnh thật</h3>
+    <div class="gal" id="gal">
+      <figure><img loading="lazy" src="tingtong-2025.jpg" alt=""><figcaption>TingTong · Ngày hội Nhân bản hiệu suất, 2025</figcaption></figure>
+      <figure><img loading="lazy" src="msb.jpg" alt=""><figcaption>MSB · Action Learning cho giám đốc cấp cao</figcaption></figure>
+      <figure><img loading="lazy" src="baoviet.jpg" alt=""><figcaption>Bảo Việt Life · Action Learning cho giám đốc</figcaption></figure>
+      <figure><img loading="lazy" src="oppo-reno.jpg" alt=""><figcaption>OPPO · sân khấu ra mắt dòng Reno</figcaption></figure>
+      <figure><img loading="lazy" src="ra-mat-sach.jpg" alt=""><figcaption>Ra mắt sách, 2025</figcaption></figure>
+      <figure><img loading="lazy" src="sach.jpg" alt=""><figcaption>Sách · NXB Văn Học</figcaption></figure>
+      <figure><img loading="lazy" src="calc.jpg" alt=""><figcaption>Chứng nhận CALC · WIAL</figcaption></figure>
+      <figure><img loading="lazy" src="oppo-ky-niem.jpg" alt=""><figcaption>Kỷ niệm chương OPPO, 2019</figcaption></figure>
+    </div>
+    <div class="gal-nav"><button type="button" id="gPrev" aria-label="Ảnh trước">←</button><button type="button" id="gNext" aria-label="Ảnh sau">→</button></div>
+
+    <h3 class="sub-h">15 thương hiệu đã đồng hành huấn luyện</h3>
+        <div class="logos"><img loading="lazy" src="logo-khach.jpg" alt="Logo các thương hiệu đã đồng hành"></div>
+
+    <h3 class="sub-h">Lãnh đạo đã đồng hành nói gì</h3>
+    <div class="tst" id="tst"></div>
+  </div>
+</section>
+
+<!-- S7 Cam kết -->
+<section>
+  <div class="wrap">
+    <span class="label">Cam kết</span>
+    <h2>Mình nhận phần rủi ro, bạn chỉ cần chia sẻ thật</h2>
+    <ul class="commit">
+      <li><b>Miễn phí từ bước 1 đến bước 4,</b> không ràng buộc.</li>
+      <li><b>Nói thẳng:</b> nếu bài toán của bạn không cần đào tạo, mình sẽ nói rõ và gợi ý hướng khác.</li>
+      <li><b>Khi hợp tác:</b> làm đúng cam kết mà bạn không hài lòng thì không thu phí.</li>
+      <li><b>Bảo mật:</b> chỉ mình đọc phiếu, và chỉ dùng cho đội nhóm của bạn.</li>
+    </ul>
+    <div style="margin-top:22px"><a class="btn" href="#phieu" data-go>Bắt đầu gọi tên bài toán →</a></div>
+  </div>
+</section>
+
+<!-- S9 Phiếu -->
+<section class="form-sec" id="phieu">
+  <div class="wrap">
+    <div class="card" id="card"></div>
+  </div>
+</section>
+
+<!-- S11 Hỏi đáp -->
+<section>
+  <div class="wrap">
+    <span class="label">Hỏi đáp</span>
+    <h2>Bạn có thể đang thắc mắc</h2>
+    <div class="faq"><h3>Mất bao lâu?</h3><p>Khoảng 25 phút. Điền dở thì trang tự lưu trên máy, bạn quay lại điền tiếp.</p></div>
+    <div class="faq"><h3>Có câu không trả lời được thì sao?</h3><p>Cứ bỏ qua. Mình sẽ cùng bạn làm rõ ở buổi Zoom.</p></div>
+    <div class="faq"><h3>Sau buổi Zoom có bắt buộc hợp tác không?</h3><p>Không. Bạn quyết định khi thấy phù hợp.</p></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap ft">
+    <img class="ft-img" src="anh-chan-dung.jpg" alt="Coach Toma Nhưỡng">
+    <div class="ft-body">
+      <b class="ft-name">Coach Toma Nhưỡng</b>
+      <span class="ft-tag">Giải quyết vấn đề hiệu suất cao</span>
+      <svg class="tri" viewBox="0 0 320 320" role="img" aria-label="La bàn giá trị lõi: Hiện diện, Kỷ luật, Phục vụ, ở giữa là Yêu thương">
+        <circle cx="160" cy="160" r="128" fill="none" stroke="#FDB913" stroke-width="2"/>
+        <circle cx="160" cy="160" r="118" fill="none" stroke="#FDB913" stroke-width="1" opacity=".6"/>
+        <line x1="278.0" y1="160.0" x2="264.0" y2="160.0" stroke="#FDB913" stroke-width="2"/><line x1="243.4" y1="243.4" x2="237.8" y2="237.8" stroke="#FDB913" stroke-width="1"/><line x1="160.0" y1="278.0" x2="160.0" y2="264.0" stroke="#FDB913" stroke-width="2"/><line x1="76.6" y1="243.4" x2="82.2" y2="237.8" stroke="#FDB913" stroke-width="1"/><line x1="42.0" y1="160.0" x2="56.0" y2="160.0" stroke="#FDB913" stroke-width="2"/><line x1="76.6" y1="76.6" x2="82.2" y2="82.2" stroke="#FDB913" stroke-width="1"/><line x1="160.0" y1="42.0" x2="160.0" y2="56.0" stroke="#FDB913" stroke-width="2"/><line x1="243.4" y1="76.6" x2="237.8" y2="82.2" stroke="#FDB913" stroke-width="1"/>
+        <g fill="#FDB913" font-size="13" font-weight="700" text-anchor="middle"><text x="160" y="22">N</text><text x="160" y="310">S</text><text x="16" y="165">W</text><text x="304" y="165">E</text></g>
+        <polygon points="160,70 82,205 238,205" fill="none" stroke="#FDB913" stroke-width="2"/>
+        <g fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle"><text x="160" y="60">HIỆN DIỆN</text><text x="88" y="226">KỶ LUẬT</text><text x="232" y="226">PHỤC VỤ</text></g>
+        <g stroke="#FFD400" stroke-width="3" stroke-linecap="round"><line x1="160" y1="118" x2="160" y2="152"/><line x1="148" y1="129" x2="172" y2="129"/></g>
+        <text x="160" y="178" text-anchor="middle" fill="#FFD400" font-size="14" font-weight="800">YÊU THƯƠNG</text>
+      </svg>
+      <a class="ft-fb" href="https://facebook.com/tomanhuong" target="_blank" rel="noopener">facebook.com/tomanhuong</a>
+      <span class="ver">Phiên bản 1.0.0</span>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="sticky"><a class="btn" href="#phieu" data-go>Bắt đầu gọi tên bài toán →</a></div>
+
+<script>
+/* ---------- Bộ câu hỏi (nguyên văn phiếu v5) ---------- */
+const STEPS = [
+ {id:'A', title:'A. Giới thiệu', sub:'Đội nhóm của bạn là ai, bạn là ai · khoảng 3 phút', groups:[
+  {name:'Đội nhóm của bạn', qs:[
+   ['A1','Tên tổ chức, đội nhóm và lĩnh vực','Để hiểu đặc thù ngành của bạn.','Phòng Kinh doanh – Công ty ABC, phân phối thiết bị y tế'],
+   ['A2','Quy mô nhân sự cả tổ chức','Để chọn cách triển khai phù hợp.','',['Dưới 20 người','20–50 người','51–200 người','Trên 200 người']],
+   ['A3','Đội nhóm này làm gì, phục vụ ai?','Để biết tổ chức trông đợi gì ở họ.','Đội 12 người chăm sóc khách sau bán'],
+  ]},
+  {name:'Bạn – người điền phiếu', qs:[
+   ['A4','Họ tên và chức danh của bạn','Để xưng hô và trao đổi đúng người.','Nguyễn Thị Lan – Trưởng phòng Nhân sự','input'],
+   ['A5','Vai trò của bạn với dự án này','Để biết cần trao đổi gì với bạn.','',['Người ra quyết định cuối cùng','Đầu mối triển khai','Quản lý trực tiếp đội nhóm','Khác']],
+   ['A6','Điện thoại, Zalo, email','Để gửi câu hỏi và hẹn lịch Zoom.','0912 xxx xxx (Zalo) · lan@abc.vn','input'],
+   ['A7','Người duyệt cuối cùng (nếu không phải bạn)','Người này nên dự buổi Zoom để chốt nhanh.','Anh Trần Minh – Giám đốc điều hành','input'],
+  ]}]},
+ {id:'B1', title:'B. Gọi tên bài toán', sub:'Bước 1/4 · Điều bạn đang thấy', note:'Bạn chưa cần biết "vấn đề thật" là gì. Trả lời từng câu, bài toán sẽ tự rõ dần.', groups:[{qs:[
+   ['B1','Điều gì đang khiến bạn trăn trở về đội nhóm?','Bắt đầu từ điều bạn thấy, bằng lời của bạn.','Khách phàn nàn nhiều, doanh số tháng nào cũng hụt'],
+   ['B2','Bằng chứng, con số nào cho thấy điều đó?','Tách sự thật khỏi cảm nhận; là mốc đo sau dự án.','Quý 3 có 40 khách phàn nàn; tỷ lệ chốt 15%, mong 30%'],
+   ['B3','Vì sao cần giải quyết lúc này?','Để biết mức độ quan trọng và cấp bách.','Tháng 3/2027 mở chi nhánh mới'],
+ ]}]},
+ {id:'B2', title:'B. Gọi tên bài toán', sub:'Bước 2/4 · Ai liên quan', groups:[{qs:[
+   ['B4','Nhóm người nào cần thay đổi?','Giải pháp phải đúng người.','Nhân viên kinh doanh tuyến 1, miền Bắc'],
+   ['B5','Có bao nhiêu người?','Để chọn hình thức: kèm 1–1, lớp nhỏ hay nhiều đợt.','25 người','input'],
+   ['B6','Họ làm việc ở đâu?','Để biết nên làm online hay trực tiếp.','',['Văn phòng','Hiện trường, cửa hàng, nhà máy','Làm từ xa','Kết hợp']],
+   ['B7','Một ngày làm việc của họ thế nào?','Để giải pháp gắn với việc hằng ngày.','Sáng họp 15 phút, gặp khách cả ngày, tối báo cáo CRM'],
+   ['B8','Trình độ, thâm niên, kinh nghiệm chung?','Để nội dung vừa sức họ.','60% làm dưới 1 năm, chưa học bán hàng bài bản'],
+ ]}]},
+ {id:'B3', title:'B. Gọi tên bài toán', sub:'Bước 3/4 · Thói quen nào chưa có', groups:[{qs:[
+   ['B9','Nếu bài toán được giải, mỗi ngày họ sẽ LÀM gì khác?','Kết quả đến từ hành vi lặp lại mỗi ngày.','Gửi tóm tắt cho khách trong 24 giờ, gọi lại sau 3 ngày'],
+   ['B10','Gọi tên thói quen đó trong một cụm từ','Gọi được tên là đã thấy bài toán thật. Phần C sẽ soi đúng thói quen này.','Thói quen chăm sóc khách sau buổi gặp','input',null,true],
+   ['B11','Hiện họ đang làm gì thay vào đó?','Thói quen cũ là thứ cần thay.','Gặp xong là thôi, chờ khách tự gọi lại'],
+   ['B12','Thói quen này đã có tiêu chuẩn mô tả chưa?','Chưa có thì cần viết tiêu chuẩn trước.','',['Có, đã có văn bản','Có, nhưng chỉ nói miệng','Chưa có','Chưa rõ']],
+ ]}]},
+ {id:'B4', title:'B. Gọi tên bài toán', sub:'Bước 4/4 · Điều gì cản trở thói quen đó', groups:[{qs:[
+   ['B13','Theo bạn, điều gì đang cản trở thói quen này hình thành?','Câu quan trọng nhất. Phần C sẽ giúp bạn soi kỹ hơn.','Ngại gọi lại vì sợ bị từ chối; cuối ngày dồn báo cáo','text',null,true],
+   ['B14','Đã từng thử giải quyết chưa? Nếu rồi: làm gì, kết quả ra sao?','Để không lặp lại cách đã không hiệu quả.','Học 1 ngày năm 2025, sau 1 tháng lại như cũ'],
+   ['B15','Người khác nhìn bài toán này thế nào?','Biết ai đồng tình, ai có ý khác giúp giải pháp được nhiều bên ủng hộ.','Chị Hoa – Giám đốc kinh doanh: cho rằng nhân viên thiếu kỹ năng đàm phán, đồng tình một phần'],
+ ]}]},
+ {id:'C', title:'C. Soi kỹ điều cản trở', sub:'6 khía cạnh · khoảng 7 phút', kc:true},
+ {id:'D', title:'D. Đề xuất của bạn', sub:'Mình sẽ chốt cùng bạn ở buổi Zoom · khoảng 3 phút', groups:[{qs:[
+   ['D1','Khi thói quen đã hình thành, bạn mong thấy kết quả gì?','Là đích đến để hai bên cùng đo.','Sau 3 tháng, 90% khách được gọi lại đúng hẹn'],
+   ['D2','Bạn muốn bắt đầu khi nào?','Để mình đề xuất tiến độ khả thi.','Tháng 2/2027, tránh tuần trước Tết','input'],
+   ['D3','Hình thức bạn thấy phù hợp?','Ý ban đầu, mình sẽ tư vấn thêm.','',['Trực tiếp','Online qua Zoom','Kết hợp','Nhờ tư vấn']],
+   ['D4','Ngân sách bạn sẵn sàng đầu tư để giải bài toán này?','Để mình đề xuất phương án vừa ngân sách, không thừa không thiếu.','',['Dưới 20 triệu','20–50 triệu','50–100 triệu','100–200 triệu','Trên 200 triệu','Chưa xác định, cần tư vấn']],
+   ['D5','Giới hạn khác mình cần biết?','Để đề xuất sát thực tế.','Chỉ học sau 17h; không học cuối tuần'],
+   ['D6','Khung giờ Zoom và ai tham dự?','Để hẹn lịch ngay sau khi đọc phiếu.','Thứ 3, 9h–11h · Chị Hoa'],
+   ['D7','Tài liệu muốn gửi kèm, điều khác muốn chia sẻ','Để mình hiểu nhanh, bạn không phải viết lại.','Quy trình bán hàng, KPI quý 3'],
+ ]}]},
+];
+const KC = [
+ ['Bản thân người làm',[
+  ['K1','Họ có MUỐN làm thói quen này không?','Thấy có ý nghĩa, có lợi cho họ? Là việc chính hay việc phụ?','"Việc này đâu phải của em."'],
+  ['K2','Họ có BIẾT CÁCH và LÀM ĐƯỢC không?','Đủ kiến thức, kỹ năng, sức khỏe để làm đúng?','Chưa biết cách hỏi nhu cầu khách.']]],
+ ['Sếp và đồng nghiệp',[
+  ['K3','Người xung quanh có CỔ VŨ thói quen này không?','Làm tốt có được khen? Sếp có làm gương? Văn hóa nhóm ủng hộ hay cản?','Làm tốt mà không ai nhắc tới.'],
+  ['K4','Có ai CHỈ DẪN, HỖ TRỢ khi họ vướng không?','Việc cần làm được nói rõ? Vướng thì hỏi được ai?','Quy trình chỉ nói miệng trong họp.']]],
+ ['Chính sách và môi trường',[
+  ['K5','Thưởng, phạt, KPI có KHUYẾN KHÍCH thói quen này không?','Làm đúng được gì, không làm thì sao?','Chỉ thưởng doanh số, không tính việc gọi lại khách.'],
+  ['K6','Công cụ, quy trình, thời gian có giúp làm DỄ không?','Đủ phần mềm, biểu mẫu, thời gian để làm?','CRM không nhắc lịch gọi lại.']]],
+];
+const LV = ['Không cản trở','Cản trở một phần','Cản trở rõ rệt','Chưa biết'];
+const TOP = ['K1 · Không muốn làm','K2 · Chưa biết cách, chưa làm được','K3 · Xung quanh không cổ vũ','K4 · Thiếu chỉ dẫn, hỗ trợ','K5 · Thưởng, phạt, KPI chưa khuyến khích','K6 · Công cụ, thời gian chưa thuận tiện'];
+
+/* Danh sách mã câu dùng để đếm tiến độ */
+const ALLQ = [];
+STEPS.forEach(s=>{ if(s.groups) s.groups.forEach(g=>g.qs.forEach(q=>ALLQ.push(q[0]))); });
+KC.forEach(g=>g[1].forEach(k=>ALLQ.push(k[0]+'_muc')));
+ALLQ.push('K7_1','K7_2');
+
+/* ---------- Lưu nháp trên máy ---------- */
+/* ---------- Cấu hình: dán link máy chủ Apps Script vào đây (một lần) ---------- */
+const PHIEN='1.0.0';
+const API_URL='https://script.google.com/macros/s/AKfycbwkqRR0e4mzUoUEmgi-EJ0BOJgtcUMQZXKEKPi6738NY738eRQPtD7s0CuuzZEgbBJ9/exec';   // ví dụ: https://script.google.com/macros/s/xxxx/exec
+const KEY='goi-ten-bai-toan-nhap';
+let data={}, step=0, sent=false, phieuId='', warned=false;
+function taoId(){ try{ return crypto.randomUUID().replace(/-/g,''); }catch(e){ return Date.now().toString(36)+Math.random().toString(36).slice(2,12); } }
+try{ const s=JSON.parse(localStorage.getItem(KEY)||'{}'); data=s.data||{}; step=s.step||0; phieuId=s.phieuId||''; }catch(e){}
+if(!phieuId) phieuId=taoId();
+function save(){ try{ localStorage.setItem(KEY,JSON.stringify({data,step,phieuId})); setSaved('Đã lưu nháp trên máy này'); }catch(e){ setSaved(''); } }
+function setSaved(t){ const el=document.getElementById('saved'); if(el) el.textContent=t; }
+const esc = s => String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function answered(){ return ALLQ.filter(k=>(data[k]||'').toString().trim()).length; }
+
+/* ---------- Vẽ một câu ---------- */
+function qHtml(q){
+  const [code,text,why,ph,kind,opts0,star]=q;
+  const opts = Array.isArray(kind)?kind:opts0;
+  const v=data[code]||'';
+  let field;
+  if(opts){
+    field='<div class="opts" data-k="'+code+'">'+opts.map(o=>'<button type="button" class="'+(v===o?'on':'')+'" data-v="'+esc(o)+'">'+esc(o)+'</button>').join('')+'</div>';
+  } else if(kind==='input'){
+    field='<input data-k="'+code+'" value="'+esc(v)+'" placeholder="VD: '+esc(ph)+'">';
+  } else {
+    field='<textarea data-k="'+code+'" placeholder="VD: '+esc(ph)+'">'+esc(v)+'</textarea>';
+  }
+  return '<div class="q'+(star?' star':'')+'"><label><span class="code">'+code+'</span>'+(star?'★ ':'')+esc(text)+'</label><div class="why">'+esc(why)+'</div>'+field+'</div>';
+}
+
+/* ---------- Vẽ phiếu ---------- */
+function render(){
+  const card=document.getElementById('card');
+  if(sent){ return renderThanks(); }
+  let h='<div class="prog"><div class="prog-top"><span>Phiếu Gọi tên bài toán</span><span id="cnt">Đã trả lời '+answered()+'/'+ALLQ.length+'</span></div><div class="bar"><i id="barfill" style="width:'+pct()+'%"></i></div></div>';
+  h+='<div class="skip-note">Trả lời lần lượt, bài toán sẽ rõ dần ngay trong lúc điền. Câu nào chưa trả lời được thì cứ bỏ qua; điền dở, trang tự lưu trên máy.</div>';
+  let lastPart='';
+  STEPS.forEach(s=>{
+    const letter=s.id[0];
+    if(letter!==lastPart){
+      lastPart=letter;
+      const sub=s.id==='B1'?'Đi qua 4 bước · khoảng 12 phút':s.sub.split(' · ').pop();
+      h+='<div class="part-band"><span class="pl">'+letter+'</span><div><b>'+esc(s.title.split('. ')[1])+'</b><small>'+esc(sub)+'</small></div></div>';
+      if(s.note) h+='<div class="skip-note">'+esc(s.note)+'</div>';
+    }
+    if(s.id[0]==='B') h+='<div class="grp-title step-head">'+esc(s.sub)+'</div>';
+    if(s.kc){
+      const hb=(data.B10||'').trim();
+      h+='<div class="habit" id="habit">'+habitText(hb)+'</div>';
+      h+='<p class="why" style="font-size:14px;color:var(--sub)">Một thói quen chỉ hình thành khi người làm vừa MUỐN làm, vừa LÀM ĐƯỢC, và xung quanh họ cũng giúp họ. Với từng khía cạnh: chọn mức cản trở, ghi một ví dụ nếu có.</p>';
+      KC.forEach(g=>{
+        h+='<div class="grp-title">'+esc(g[0])+'</div>';
+        g[1].forEach(k=>{
+          const m=data[k[0]+'_muc']||'';
+          h+='<div class="kc"><div class="k-h"><span class="kcode">'+k[0]+'</span>'+esc(k[1])+'</div><div class="k-d">'+esc(k[2])+'</div>'+
+            '<div class="opts" data-k="'+k[0]+'_muc">'+LV.map(o=>'<button type="button" class="'+(m===o?'on':'')+'" data-v="'+o+'">'+o+'</button>').join('')+'</div>'+
+            '<textarea class="kta" data-k="'+k[0]+'_vd" placeholder="Ví dụ ở đội nhóm bạn. VD: '+esc(k[3])+'">'+esc(data[k[0]+'_vd']||'')+'</textarea></div>';
+        });
+      });
+      h+='<div class="grp-title">Câu chốt</div>';
+      h+=qHtml(['K7_1','Khía cạnh cản trở lớn nhất','Chọn 1 trong 6 khía cạnh.','',TOP]);
+      h+=qHtml(['K7_2','Khía cạnh cản trở lớn thứ hai','Chọn 1 trong 6 khía cạnh.','',TOP]);
+    } else {
+      s.groups.forEach(g=>{ if(g.name) h+='<div class="grp-title">'+esc(g.name)+'</div>'; g.qs.forEach(q=>h+=qHtml(q)); });
+    }
+  });
+  h+='<input type="text" id="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">';
+  h+='<div class="warn" id="warn" hidden></div>';
+  h+='<div class="nav"><button class="btn" id="send">Gửi phiếu cho mình</button></div>';
+  h+='<div class="save-state" id="saved"></div>';
+  card.innerHTML=h;
+  bind();
+}
+function habitText(hb){ return 'Thói quen cần hình thành: '+(hb?esc(hb):'<i>(điền ở câu B10 phía trên)</i>'); }
+function pct(){ return Math.round(answered()/ALLQ.length*100); }
+function bind(){
+  const card=document.getElementById('card');
+  card.querySelectorAll('textarea,input').forEach(el=>el.addEventListener('input',()=>{
+    data[el.dataset.k]=el.value; save(); updCount();
+    if(el.dataset.k==='B10'){ const hb=document.getElementById('habit'); if(hb) hb.innerHTML=habitText(el.value.trim()); }
+  }));
+  card.querySelectorAll('.opts').forEach(box=>box.addEventListener('click',e=>{
+    const b=e.target.closest('button'); if(!b) return;
+    const k=box.dataset.k; data[k]= data[k]===b.dataset.v ? '' : b.dataset.v;
+    box.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.v===data[k])); save(); updCount();
+  }));
+  document.getElementById('send').onclick=submit;
+}
+function updCount(){ const t=document.getElementById('cnt'); if(t) t.textContent='Đã trả lời '+answered()+'/'+ALLQ.length; const f=document.getElementById('barfill'); if(f) f.style.width=pct()+'%'; }
+function scrollCard(){ document.getElementById('phieu').scrollIntoView({behavior:'smooth'}); }
+
+/* ---------- Gửi phiếu: chống trùng bằng phieuId, thử lại 3 lần, giữ nháp khi lỗi ---------- */
+function showWarn(html){ const w=document.getElementById('warn'); w.innerHTML=html; w.hidden=false; }
+async function post(body){
+  const r=await fetch(API_URL,{method:'POST',body:JSON.stringify(body)});   // thân chữ thuần, không đặt header
+  return r.json();
+}
+async function submit(){
+  const btn=document.getElementById('send');
+  if(!String(data.A6||'').trim() && !warned){
+    warned=true;
+    showWarn('Bạn chưa để lại <b>điện thoại, Zalo hoặc email</b> (câu A6), nên mình chưa thể phản hồi trong 24 giờ. Bạn điền thêm ở câu A6, hoặc bấm <b>Gửi phiếu</b> lần nữa để gửi luôn.');
+    document.getElementById('warn').scrollIntoView({behavior:'smooth',block:'center'});
+    return;
+  }
+  btn.disabled=true; btn.textContent='Đang gửi…';
+  if(!API_URL){ await new Promise(r=>setTimeout(r,500)); return xong(true); }   // bản xem thử: chưa nối máy chủ
+  const body={action:'gui',id:phieuId,phien:PHIEN,website:document.getElementById('hp').value,data};
+  let err='';
+  for(let i=0;i<3;i++){
+    try{ const res=await post(body); if(res&&res.ok) return xong(false); err=(res&&res.error)||'loi'; if(err==='rate_limited'||err==='too_long') break; }
+    catch(e){ err='mang'; }
+    await new Promise(r=>setTimeout(r,[1000,3000,0][i]));
+  }
+  btn.disabled=false; btn.textContent='Gửi lại phiếu';
+  showWarn('<b>Chưa gửi được phiếu</b>'+(err==='mang'?' vì mạng đang chập chờn':'')+'. Câu trả lời của bạn vẫn được giữ trên máy này. Bạn bấm <b>Gửi lại phiếu</b> sau ít phút, hoặc nhắn mình qua <a href="https://facebook.com/tomanhuong" target="_blank" rel="noopener">facebook.com/tomanhuong</a>.');
+}
+function xong(xemThu){
+  sent=true; try{ localStorage.removeItem(KEY); }catch(e){}
+  render(); scrollCard();
+  if(xemThu){ const c=document.querySelector('.thanks'); if(c) c.insertAdjacentHTML('beforeend','<p class="note">Bản xem thử: phiếu chưa được gửi đi vì trang chưa nối máy chủ.</p>'); }
+}
+function renderThanks(){
+  const name=(data.A4||'').split(/[–-]/)[0].trim();
+  document.getElementById('card').innerHTML='<div class="thanks"><div class="ok">✓</div><div class="step-title">Cảm ơn '+(name?esc(name):'bạn')+', mình đã nhận phiếu của bạn!</div>'+
+  '<p style="margin-top:10px">Trong vòng <b>24 giờ</b>, mình sẽ liên hệ qua số điện thoại hoặc email bạn để lại, để hỏi thêm (nếu cần) và hẹn lịch Zoom.</p>'+
+  '<div class="wait"><b style="color:var(--navy)">Trong lúc chờ:</b> hãy để ý một lần thói quen bạn vừa gọi tên <i>đã không diễn ra</i> trong tuần này. Ví dụ đó sẽ rất quý trong buổi Zoom.</div></div>';
+}
+
+/* ---------- Nút dính dưới màn hình trên điện thoại ---------- */
+const sticky=document.getElementById('sticky');
+const formSec=document.getElementById('phieu');
+window.addEventListener('scroll',()=>{
+  const r=formSec.getBoundingClientRect();
+  const inForm=r.top<window.innerHeight && r.bottom>0;
+  sticky.classList.toggle('show', window.scrollY>500 && !inForm && !sent);
+},{passive:true});
+
+/* ---------- Trích dẫn từ Hồ sơ năng lực (nguyên văn) ---------- */
+const TST=[
+ ['Sau 4 tháng triển khai, mỗi cuộc họp tối đa 1 giờ.',
+  'Trước đây, mỗi khi có vấn đề phát sinh, anh em mất nguyên một ngày chỉ để họp, việc ùn lại phải làm tới đêm, còn xung đột thì âm ỉ. Sau 4 tháng triển khai, mỗi cuộc họp tối đa 1 giờ mà ai cũng nắm được vấn đề; có bất đồng thì đối thoại thẳng, anh em vui vẻ và hỗ trợ nhau nhiều hơn.',
+  'Tháng 7/2026, tôi mời Nhưỡng triển khai chương trình Action Learning 6 tháng cho toàn bộ anh em công ty, để đội ngũ giải quyết vấn đề hiệu quả hơn và gắn kết hơn. Nhưỡng có góc nhìn sâu sắc về con người, quy trình rất chi tiết, luôn đặt những câu hỏi đơn giản mà chạm đúng bản chất; bên ngoài thì khiêm hạ, cởi mở và tình cảm.',
+  'Trần Ngọc Tú','Giám đốc, Công ty TNHH ZEN-I'],
+ ['Như một cố vấn, quân sư của tôi.',
+  'Sau 6 tháng đầu, đội ngũ hiểu rõ văn hóa doanh nghiệp và biến nó thành bộ câu hỏi, tiêu chí phỏng vấn để tuyển đúng người và sàng lọc lại nội bộ. Đến nay, đội ngũ cốt lõi chung tư duy, gắn bó, tự giác làm việc không cần giám sát và vui vẻ đón nhận phản hồi.',
+  'Gần 2 năm nay, anh Nhưỡng đồng hành đào tạo đội ngũ công ty tôi qua buổi Zoom 5h–7h sáng thứ Ba hằng tuần, cùng trao đổi thường xuyên qua nhóm chat, điện thoại và gặp trực tiếp. Anh cùng chúng tôi chốt mục tiêu, trực tiếp điều phối lớp, thiết kế và theo dõi các hành vi then chốt hằng ngày như bài tập Quan sát – Phân tích – Đúc kết và nhật ký integrity. Anh Nhưỡng giữ chữ tín tuyệt đối, cởi mở, chân thành, quan sát được từ cái lớn đến tiểu tiết và luôn có phương pháp xử lý – như một cố vấn, quân sư của tôi.',
+  'Vi Văn Hiệp','Giám đốc, Công ty X Holdings'],
+ ['Đóng gói và quy trình hóa được mọi thứ.',
+  'Điểm mạnh của anh Nhưỡng là đóng gói và quy trình hóa được mọi thứ: nhờ anh, em tự đóng gói tri thức của bản thân, xây quy trình, tiêu chuẩn, tiêu chí rõ ràng, rồi nhân bản thành các Agent, bot vận hành doanh nghiệp rất tốt.',
+  'Từ đầu năm 2026, anh Nhưỡng đào tạo cho đội ngũ em về văn hóa doanh nghiệp, hiệu suất cá nhân và năng lực lãnh đạo. Phong cách đào tạo của anh rất đời, đi từ những câu chuyện thường ngày để rút ra bài học. Phương pháp Action Learning mới lạ và hiệu quả, giúp cả đội cùng phát triển năng lực, cùng đóng góp cho mục tiêu chung và gắn kết hơn.',
+  'Đinh Việt Anh','Founder, Teedoo'],
+ ['Điểm hài lòng mỗi ca coach đều từ 9 trở lên trên thang điểm 10.',
+  'Trước mỗi chương trình, Nhưỡng hỏi rất kỹ về từng học viên; sau mỗi chương trình đều chủ động xin phản hồi; điểm hài lòng mỗi ca coach đều từ 9 trở lên trên thang điểm 10. Năm 2026, Nhưỡng dẫn dắt 10 người xa lạ thành một đội gắn kết, đưa nhóm lên Top 1 trong lớp gần 200 học viên chỉ sau 1 tháng.',
+  'Giai đoạn 2024–2025, Nhưỡng đồng hành cùng tôi phát triển cộng đồng X3 Năng Suất (nay là Cộng đồng Top 1%) với vai trò Coach năng suất, cùng xây dựng giáo trình và đào tạo đội ngũ phụng sự. Nhưỡng chia sẻ lại toàn bộ cách làm cho cộng đồng. Mỗi khi tôi hỏi học viên của mình về Nhưỡng, tôi đều thấy trong ánh mắt, giọng nói của họ là sự hạnh phúc, biết ơn và khâm phục, với tôi cũng vậy, tôi biết ơn Nhưỡng - Người em, người thầy của tôi rất nhiều.',
+  'Hà Thị Ái','Phó Giám đốc, Hưng Đạo Vương Academy'],
+ ['Một trong những chuyên viên đào tạo xuất sắc nhất chúng tôi từng cộng tác.',
+  'Bài giảng của Nhưỡng thực tế, cuốn hút, đánh trúng điểm nghẽn của nhân viên, giúp anh em bứt phá kỹ năng bán hàng và hoàn thiện văn hóa phục vụ.',
+  'Giai đoạn 2017–2020, Nhưỡng là một trong những chuyên viên đào tạo xuất sắc nhất chúng tôi từng cộng tác. Nhưỡng nhiệt huyết, sáng tạo, luôn kéo tinh thần cả đội lên mỗi khi gặp mục tiêu khó.',
+  'Nguyễn Tiến Thìn · Nguyễn Văn Hiếu','Leader Sale Training, OPPO Miền Bắc · Nguyên Sale Manager Area, OPPO Hà Nội'],
+];
+document.getElementById('tst').innerHTML=TST.map((t,i)=>'<div class="t"><q>'+esc(t[0])+'</q><div class="who"><b>'+esc(t[3])+'</b> · '+esc(t[4])+'</div><div class="t-full" id="tf'+i+'" hidden><p>'+esc(t[1])+'</p><p>'+esc(t[2])+'</p></div><button type="button" class="more" aria-expanded="false" aria-controls="tf'+i+'">Xem thêm ↓</button></div>').join('');
+document.getElementById('tst').addEventListener('click',e=>{const b=e.target.closest('.more');if(!b)return;const f=document.getElementById(b.getAttribute('aria-controls'));const open=f.hidden;f.hidden=!open;b.setAttribute('aria-expanded',open);b.textContent=open?'Thu gọn ↑':'Xem thêm ↓';});
+{
+  const g=document.getElementById('gal');
+  const go=d=>g.scrollBy({left:d*g.clientWidth*0.88,behavior:'smooth'});
+  document.getElementById('gPrev').onclick=()=>go(-1);
+  document.getElementById('gNext').onclick=()=>go(1);
+  g.tabIndex=0; g.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1);});
+}
+
+render();
+</script>
+</body>
+</html>
