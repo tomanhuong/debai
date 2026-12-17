@@ -366,7 +366,7 @@ footer{background:var(--navy-2);color:var(--sub-dark);padding:40px 0 calc(90px +
 /* Hồ sơ: phân loại bằng màu */
 .creds li{padding:14px 0}
 .creds li::before{display:none}
-.cr-tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 10px;margin-bottom:6px}
+.cr-tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 10px;margin-bottom:6px}
 .cr-cert .cr-tag{background:var(--gold);color:var(--navy)}
 .cr-exp .cr-tag{background:var(--teal-ink);color:var(--white)}
 .cr-book .cr-tag{border:1px solid var(--lemon);color:var(--lemon)}
@@ -379,6 +379,26 @@ footer{background:var(--navy-2);color:var(--sub-dark);padding:40px 0 calc(90px +
 .cr-time{font-size:12px;font-weight:700;color:var(--white);background:rgba(255,255,255,.12);border-radius:6px;padding:2px 8px}
 .creds li small{margin-top:6px}
 .creds li small em{font-style:normal;color:var(--white);font-weight:700}
+
+/* Nỗi đau: phân tầng màu */
+.pg{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--navy);box-shadow:0 2px 10px rgba(43,41,109,.05)}
+.pg h3{display:flex;align-items:center;gap:10px;font-size:18px;padding-bottom:10px;margin-bottom:4px;border-bottom:2px solid var(--gold)}
+.pg-n{flex:none;width:30px;height:30px;border-radius:8px;background:var(--gold);color:var(--navy);font-size:13px;font-weight:800;display:grid;place-items:center}
+.pg li{font-style:normal;color:var(--text)}
+.pg li::before{background:#E6E6F2;color:var(--navy)}
+.pg mark{background:linear-gradient(transparent 58%,rgba(255,212,0,.55) 58%);color:var(--navy);font-weight:700;padding:0 1px}
+
+/* Rà tông màu toàn trang */
+.commit li::before{content:"✓";width:26px;height:26px;border-radius:50%;background:var(--teal-ink);color:var(--white);font-size:14px;font-weight:800;display:grid;place-items:center;top:14px}
+.commit li b{color:var(--navy)}
+.faq h3{display:flex;gap:10px;align-items:flex-start}
+.faq h3::before{content:"?";flex:none;width:26px;height:26px;border-radius:50%;background:var(--gold);color:var(--navy);font-size:15px;font-weight:800;display:grid;place-items:center;margin-top:1px}
+.faq p{padding-left:36px}
+@media(min-width:860px){.commit li{border-left:4px solid var(--gold);border-radius:0 var(--r) var(--r) 0}.commit li::before{left:14px;top:16px}}
+
+/* Phiếu: mốc bước nổi rõ, đỡ đơn điệu khi điền dài */
+.step-head{display:inline-block;background:#E6F6F5;color:var(--teal-ink);border-radius:999px;padding:6px 14px;margin:26px 0 6px;border:0}
+.q.star{background:var(--warm);border-radius:12px;padding:14px;margin:6px -14px;border-bottom:0;border-left:4px solid var(--gold)}
 </style>
 </head>
 <body>
@@ -408,23 +428,23 @@ footer{background:var(--navy-2);color:var(--sub-dark);padding:40px 0 calc(90px +
         <h2>Có phải đội nhóm của bạn đang như thế này?</h2>
     <p class="pain-sub">Những điều các Sếp kể với mình nhiều nhất:</p>
     <div class="pgrid">
-      <div class="pg"><h3>Mục tiêu không về đích</h3><ul>
-        <li>"Sếp làm ô sin: ôm hết việc, nhân viên chờ nhắc mới làm."</li>
-        <li>"Giao việc xong không ai làm tới nơi tới chốn, thử một hai lần không được là bỏ."</li>
-        <li>"Cam kết làm được vài bữa rồi bỏ dở, có sự cố cũng chẳng ai báo."</li></ul></div>
-      <div class="pg"><h3>Vấn đề không được giải</h3><ul>
-        <li>"Gặp vấn đề thì im lặng tự mò, không hỏi, không báo."</li>
-        <li>"Ai cũng cái tôi cao, chưa nghe hết đã phản biện; phòng ban làm việc riêng rẽ."</li>
-        <li>"Lỗi sai cứ lặp lại, không ai nhận trách nhiệm."</li>
-        <li>"Họp nhiều, kết quả của buổi họp là lịch họp tiếp theo."</li></ul></div>
-      <div class="pg"><h3>Cách làm giỏi không nhân bản được</h3><ul>
-        <li>"Không có quy trình, mỗi người làm một kiểu, kết quả lúc lên lúc xuống."</li>
-        <li>"Tuyển người mới về không biết cách làm, sếp lại phải lao vào chữa cháy."</li>
-        <li>"Lúc nào cũng nơm nớp lo người giỏi nghỉ việc, mang đi hết chất xám của công ty."</li></ul></div>
-      <div class="pg"><h3>Đã đầu tư mà không đổi</h3><ul>
-        <li>"Cho đi học, về hào hứng được vài tuần, rồi mọi thứ trở lại như trước."</li>
-        <li>"Việc cần làm mỗi ngày ai cũng biết, nhưng không ai làm đều."</li>
-        <li>"Không biết nên đầu tư vào đào tạo, công cụ, chính sách hay con người."</li></ul></div>
+      <div class="pg"><h3><span class="pg-n">01</span>Mục tiêu không về đích</h3><ul>
+        <li>"Sếp làm ô sin: <mark>ôm hết việc</mark>, nhân viên chờ nhắc mới làm."</li>
+        <li>"Giao việc xong <mark>không ai làm tới nơi tới chốn</mark>, thử một hai lần không được là bỏ."</li>
+        <li>"Cam kết làm được vài bữa rồi <mark>bỏ dở</mark>, có sự cố cũng chẳng ai báo."</li></ul></div>
+      <div class="pg"><h3><span class="pg-n">02</span>Vấn đề không được giải</h3><ul>
+        <li>"Gặp vấn đề thì <mark>im lặng tự mò</mark>, không hỏi, không báo."</li>
+        <li>"Ai cũng <mark>cái tôi cao</mark>, chưa nghe hết đã phản biện; phòng ban làm việc riêng rẽ."</li>
+        <li>"<mark>Lỗi sai cứ lặp lại</mark>, không ai nhận trách nhiệm."</li>
+        <li>"Họp nhiều, kết quả của buổi họp là <mark>lịch họp tiếp theo</mark>."</li></ul></div>
+      <div class="pg"><h3><span class="pg-n">03</span>Cách làm giỏi không nhân bản được</h3><ul>
+        <li>"Không có quy trình, <mark>mỗi người làm một kiểu</mark>, kết quả lúc lên lúc xuống."</li>
+        <li>"Tuyển người mới về không biết cách làm, <mark>sếp lại phải lao vào chữa cháy</mark>."</li>
+        <li>"Lúc nào cũng nơm nớp lo <mark>người giỏi nghỉ việc</mark>, mang đi hết chất xám của công ty."</li></ul></div>
+      <div class="pg"><h3><span class="pg-n">04</span>Đã đầu tư mà không đổi</h3><ul>
+        <li>"Cho đi học, về hào hứng được vài tuần, rồi <mark>mọi thứ trở lại như trước</mark>."</li>
+        <li>"Việc cần làm mỗi ngày ai cũng biết, nhưng <mark>không ai làm đều</mark>."</li>
+        <li>"<mark>Không biết nên đầu tư</mark> vào đào tạo, công cụ, chính sách hay con người."</li></ul></div>
     </div>
     <div class="truth"><b>Đội ngũ không thiếu kiến thức. Đội ngũ thiếu thói quen then chốt.</b><br>Đào tạo chỉ giải được khi họ <i>chưa biết cách</i>. Gọi đúng tên bài toán giúp bạn đầu tư đúng chỗ.</div>
   </div>
