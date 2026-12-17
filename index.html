@@ -340,6 +340,28 @@ footer{background:var(--navy-2);color:var(--sub-dark);padding:40px 0 calc(90px +
   .fs-note{font-size:13px;color:var(--sub);margin:14px 0}
   .fs-send{font-size:15px;min-height:46px;padding:10px 16px}
 }
+
+/* Điểm khác biệt */
+.usp-sec{background:var(--white)}
+.usp{background:linear-gradient(150deg,var(--navy-2),var(--navy) 60%,#1F4F6E);color:var(--white);border-radius:24px;padding:26px 20px;display:grid;gap:24px;box-shadow:0 10px 40px rgba(43,41,109,.18)}
+.usp-badge{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;font-size:13px;border-radius:999px;padding:5px 14px;margin-bottom:14px}
+.usp h2{color:var(--white);font-size:28px;line-height:1.25}
+.usp h2 em{font-style:normal;color:var(--lemon)}
+.usp-lead{color:var(--sub-light);font-size:17px}
+.usp-pts{list-style:none;margin-top:18px;display:grid;gap:12px}
+.usp-pts li{background:rgba(255,255,255,.07);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:12px 14px;color:var(--sub-light);font-size:15px}
+.usp-pts b{display:block;color:var(--white);font-size:17px;margin-bottom:2px}
+.usp-proof img{border-radius:10px;background:var(--white);padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.usp-proof figcaption{margin-top:14px;color:var(--sub-light);font-size:15px}
+.usp-proof figcaption b{color:var(--white)}
+.usp-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.usp-chips li{font-size:13px;font-weight:600;color:var(--white);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 12px}
+@media(min-width:860px){
+  .usp{grid-template-columns:6fr 5fr;gap:48px;padding:48px;align-items:center}
+  .usp h2{font-size:40px}
+  .usp-lead{font-size:19px}
+  .usp-proof img{transform:rotate(1.5deg)}
+}
 </style>
 </head>
 <body>
@@ -406,6 +428,29 @@ footer{background:var(--navy-2);color:var(--sub-dark);padding:40px 0 calc(90px +
   </div>
 </section>
 
+<!-- S5 Điểm khác biệt: an toàn để thay đổi -->
+<section class="usp-sec" id="khacbiet">
+  <div class="wrap">
+    <div class="usp">
+      <div class="usp-txt">
+        <span class="usp-badge">★ Điểm khác biệt</span>
+        <h2>Đội nhóm chỉ thay đổi khi thấy <em>an toàn để thay đổi</em></h2>
+        <p class="usp-lead">Thói quen mới nào cũng cần người dám thử, dám sai, dám nói "em chưa làm được". Đội còn sợ bị trách thì mọi giải pháp đều dừng trên giấy.</p>
+        <ul class="usp-pts">
+          <li><b>Dám nói thật</b>Vấn đề được gọi tên sớm, không ai im lặng tự mò.</li>
+          <li><b>Dám thử, dám sai</b>Thói quen mới được tập thật; sai thì cả đội cùng học, không đổ lỗi.</li>
+          <li><b>Nhìn thấy, đo được, rèn được</b>An toàn tâm lý là những hành vi cụ thể, không chỉ là cảm giác.</li>
+        </ul>
+      </div>
+      <figure class="usp-proof">
+        <img loading="lazy" src="chung-chi-tps.jpg" alt="Chứng chỉ Team Psychological Safety Certified Practitioner của Nguyễn Văn Nhưỡng, TEAM.AS.ONE, số 01293, ngày 05/12/2026">
+        <figcaption>Mình là <b>một trong những người Việt Nam đầu tiên</b> được chứng nhận <b>Team Psychological Safety Certified Practitioner</b>.</figcaption>
+        <ul class="usp-chips"><li>TEAM.AS.ONE</li><li>Peter Cauwelier, PhD</li><li>28 giờ được ICF công nhận</li><li>Số 01293 · 12/2026</li></ul>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <!-- S6 Người đồng hành -->
 <section class="coach" id="coach">
   <div class="wrap coach-top">
@@ -415,6 +460,7 @@ footer{background:var(--navy-2);color:var(--sub-dark);padding:40px 0 calc(90px +
     <div>
       <h2>Coach Toma Nhưỡng</h2>
       <ul class="creds">
+        <li><b>Team Psychological Safety Certified Practitioner</b> · TEAM.AS.ONE · 05/12/2026<small>Chuyên gia thực hành được chứng nhận quốc tế về an toàn tâm lý đội nhóm · 28 giờ đào tạo được ICF công nhận</small></li>
         <li><b>Certified Action Learning Coach</b> · WIAL · 31/12/2025 – 31/12/2027<small>Huấn luyện viên Action Learning được chứng nhận quốc tế (CALC) tại Hà Nội · WIAL Việt Nam</small></li>
         <li><b>Đồng sáng lập</b> · Công ty CP Tập đoàn TingTong (2020 – nay)<small>Đơn vị quản lý vận hành trên 2.000 căn hộ chung cư</small></li>
         <li><b>Huấn luyện viên</b> · X3 Năng Suất (2022 – 2026)<small>Cộng đồng huấn luyện năng suất với hơn 40.000 học viên</small></li>
